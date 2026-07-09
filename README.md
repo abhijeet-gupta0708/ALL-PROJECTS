@@ -7,15 +7,19 @@ From beginner experiments to polished mini-projects — everything lives here �
 
 ## 📁 Folder Structure
 Projects /
- ├── Portfolio
- ├── Todo App
- ├── Robo-Speaking
- ├── Weather-App
- ├── GAMES / ROCK_PAPER_SCISSOR
- ├── AMAZON Clone
- ├── CSS Battle
- ├── FLIPKART Clone
- └── Side Projects
+ Projects/
+├── Portfolio
+├── Todo App
+├── Currency Exchanger
+├── Robo-Speaking
+├── Weather-App
+├── GAMES
+│   ├── ROCK_PAPER_SCISSOR
+│   └── Tic-Tac-Toe
+├── AMAZON Clone
+├── CSS Battle
+├── FLIPKART Clone
+└── Side Projects
 
 Each folder contains its own code, assets, and sometimes its own README.
 
